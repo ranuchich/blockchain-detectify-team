@@ -1,0 +1,84 @@
+body {
+    font-family: system-ui, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #0b5;
+    color: #fff;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav a {
+    color: #fff;
+    margin-right: 12px;
+    text-decoration: none;
+}
+
+main {
+    padding: 16px;
+}
+
+label {
+    display: block;
+    margin-top: 8px;
+}
+
+input {
+    padding: 8px;
+    width: 320px;
+    max-width: 95%;
+}
+
+button {
+    margin-top: 12px;
+    padding: 8px 14px;
+    background: #0b5;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    font-size: 14px;
+}
+
+.flash {
+    list-style: none;
+    padding: 0;
+}
+
+.flash li {
+    margin: 8px 0;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+.flash .success {
+    background: #e6ffed;
+    border: 1px solid #b7f5c3;
+}
+
+.flash .error {
+    background: #ffecec;
+    border: 1px solid #ffb3b3;
+}
+
+.hint {
+    color: #666;
+    font-size: 14px;
+    margin-top: 8px;
+}
